@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rincón de Calma — Bienestar y Respiración</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Rincón de Calma</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Inicio</a></li>
+                <li><a href="multimedia.html">Multimedia</a></li>
+                <li><a href="#estado">Estado</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <img src="rincon_calma.jpg" alt="Rincón tranquilo de relajación con cuadro iluminado y plantas" class="img-hero">
+            <div class="hero-text">
+                <h2>Crea tu Espacio de Tranquilidad</h2>
+                <p>Un proyecto enfocado en cómo el entorno y las pausas de respiración ayudan a reducir el estrés y recuperar la concentración.</p>
+            </div>
+        </section>
+
+        <section class="content">
+            <h2>¿De qué trata este proyecto?</h2>
+            <p><strong>Rincón de Calma</strong> reúne ideas sencillas para desconectar del ritmo acelerado del día. A través de un espacio visual agradable y ejercicios cortos de respiración, cualquier persona puede tomar un descanso efectivo en casa o antes de estudiar.</p>
+        </section>
+
+        <section id="estado" class="content estado-box">
+            <h2>Estado del proyecto (State)</h2>
+            <p><strong>Estado actual:</strong> Listo para publicar en GitHub Pages.</p>
+            <p><strong>Avance:</strong> Página principal, sección multimedia con video verificado y nómina de integrantes completados.</p>
+            <p><strong>Versión:</strong> 1.0 — Lista para generar QR.</p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="integrantes">
+            <h3>Integrantes del proyecto</h3>
+            <ul>
+                <li>Borbor Borbor Valentina</li>
+                <li>Camino Noristz Carla</li>
+                <li>Echeverria Mendoza Valentina</li>
+                <li>Roman Reyes Jean</li>
+                <li>Suarez Zevallos Fabiana</li>
+            </ul>
+        </div>
+        <p>&copy; 2026 Rincón de Calma — Bienestar digital.</p>
+     </footer>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multimedia — Rincón de Calma</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Rincón de Calma</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="multimedia.html" class="active">Multimedia</a></li>
+                <li><a href="index.html#estado">Estado</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="content">
+        <section>
+            <h2>Concepto de multimedia</h2>
+            <p>La <strong>multimedia</strong> es el uso combinado de texto, imágenes, audio y video en un mismo lugar digital para explicar una idea de forma más clara, visual y fácil de entender.</p>
+        </section>
+
+        <section class="video-section">
+            <h2>Video de referencia: Técnica de Respiración Profunda</h2>
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/_9OdL6c10Sg" title="Técnica de respiración tranquilizante" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <p class="video-note">
+                Si prefieres abrirlo directo en YouTube:
+                <a href="http://www.youtube.com/watch?v=_9OdL6c10Sg" target="_blank" rel="noopener noreferrer">Ver en YouTube</a>.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="integrantes">
+            <h3>Integrantes del proyecto</h3>
+            <ul>
+                <li>Borbor Borbor Valentina</li>
+                <li>Camino Noristz Carla</li>
+                <li>Echeverria Mendoza Valentina</li>
+                <li>Roman Reyes Jean</li>
+                <li>Suarez Zevallos Fabiana</li>
+            </ul>
+        </div>
+        <p>&copy; 2026 Rincón de Calma — Bienestar digital.</p>
+    </footer>
+</body>
+</html>
